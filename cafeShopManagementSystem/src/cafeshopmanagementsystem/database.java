@@ -40,9 +40,9 @@ public class database {
             // Establish the database connection
             // Note: SSL is disabled and UTC timezone is set
             Connection connect = DriverManager.getConnection(
-                "jdbc:mysql://localhost:3306/cafe?useSSL=false&serverTimezone=UTC", 
-                "root", 
-                "root"
+                    "jdbc:mysql://localhost:3301/cafe?allowPublicKeyRetrieval=true&useSSL=false",
+                    "root",
+                "Olamilekan@12"
             );
             return connect;
         } catch (Exception e) {

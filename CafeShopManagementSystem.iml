@@ -20,5 +20,7 @@
         <SOURCES />
       </library>
     </orderEntry>
+    <orderEntry type="library" name="lib3" level="project" />
+    <orderEntry type="library" name="java" level="project" />
   </component>
 </module>
